@@ -1,0 +1,14 @@
+header{
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 20px
+}
+.resume{
+    margin:auto;
+    max-width: 800px;
+    padding: 20px;
+    border: 2px blacksolid;
+}
+.h2{
+    font-weight: bold;
+}
